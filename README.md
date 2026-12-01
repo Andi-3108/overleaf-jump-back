@@ -100,6 +100,12 @@ Bug reports and pull requests are welcome! Ideas for future versions:
 
 Jumping back is a long-requested Overleaf feature ([overleaf/overleaf#1311](https://github.com/overleaf/overleaf/issues/1311)). This script fills the gap until Overleaf builds it in.
 
+## Disclaimer
+
+This is an independent, unofficial project. It is not affiliated with, endorsed by or sponsored by Overleaf / Digital Science. "Overleaf" is a trademark of its respective owner and is used here only to describe what the script works with.
+
+The script runs entirely in your own browser: it only reads and changes the cursor and scroll position on your screen. It sends no data anywhere, does not access Overleaf's servers or APIs, and does not collect anything.
+
 ## License
 
 [MIT](LICENSE) © 2026 Andreas Kagerbauer
